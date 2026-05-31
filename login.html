@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trackify Login</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#eff6ff,#dbeafe);
+    position:relative;
+    overflow:hidden;
+}
+
+/* Background Glow */
+body::before{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:rgba(37,99,235,0.15);
+    border-radius:50%;
+    top:-100px;
+    right:-100px;
+    filter:blur(50px);
+}
+
+body::after{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:rgba(96,165,250,0.15);
+    border-radius:50%;
+    bottom:-100px;
+    left:-100px;
+    filter:blur(50px);
+}
+
+/* Back Button */
+.back-btn{
+    position:absolute;
+    top:25px;
+    left:25px;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    padding:12px 18px;
+    border-radius:12px;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.back-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 25px rgba(37,99,235,.15);
+}
+
+/* Login Box */
+.container{
+    width:420px;
+    background:white;
+    padding:40px;
+    border-radius:24px;
+    box-shadow:0 20px 50px rgba(37,99,235,.12);
+    z-index:1;
+}
+
+.logo{
+    text-align:center;
+    font-size:38px;
+    font-weight:700;
+    color:#2563eb;
+    margin-bottom:8px;
+}
+
+.logo span{
+    color:#60a5fa;
+}
+
+.subtitle{
+    text-align:center;
+    color:#64748b;
+    margin-bottom:30px;
+    font-size:15px;
+}
+
+.input-group{
+    margin-bottom:18px;
+}
+
+input{
+    width:100%;
+    padding:14px 16px;
+    border:1px solid #cbd5e1;
+    border-radius:12px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+}
+
+input:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 0 4px rgba(37,99,235,.1);
+}
+
+.login-btn{
+    width:100%;
+    border:none;
+    padding:14px;
+    background:#2563eb;
+    color:white;
+    border-radius:12px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#1d4ed8;
+}
+
+.register{
+    margin-top:22px;
+    text-align:center;
+    color:#64748b;
+    font-size:14px;
+}
+
+.register a{
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.register a:hover{
+    text-decoration:underline;
+}
+
+.footer-text{
+    text-align:center;
+    margin-top:20px;
+    font-size:12px;
+    color:#94a3b8;
+}
+</style>
+</head>
+<body>
+
+<a href="index.html" class="back-btn">← Back</a>
+
+<div class="container">
+
+    <div class="logo">
+        Track<span>ify</span>
+    </div>
+
+    <div class="subtitle">
+        Smart School Bus Tracking Platform
+    </div>
+
+    <div class="input-group">
+        <input type="email" id="email" placeholder="Enter your email">
+    </div>
+
+    <div class="input-group">
+        <input type="password" id="password" placeholder="Enter your password">
+    </div>
+
+    <button class="login-btn" onclick="login()">
+        Login
+    </button>
+
+    <div class="register">
+        Don't have an account?
+        <a href="register.html">Register</a>
+    </div>
+
+    <div class="footer-text">
+        © 2026 Trackify Technologies
+    </div>
+
+</div>
+
+<script>
+function login(){
+
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    if(email.trim() === "" || password.trim() === ""){
+        alert("Please enter email and password");
+        return;
+    }
+
+    alert("Login Successful ✅");
+
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

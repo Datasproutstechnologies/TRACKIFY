@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trackify Register</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#eff6ff,#dbeafe);
+}
+
+.back-btn{
+position:absolute;
+top:25px;
+left:25px;
+background:white;
+padding:10px 18px;
+border-radius:10px;
+text-decoration:none;
+color:#2563eb;
+font-weight:600;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.container{
+width:430px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(37,99,235,.15);
+}
+
+.logo{
+text-align:center;
+font-size:32px;
+font-weight:700;
+color:#2563eb;
+margin-bottom:10px;
+}
+
+.subtitle{
+text-align:center;
+color:#64748b;
+margin-bottom:30px;
+}
+
+input{
+width:100%;
+padding:14px;
+margin-bottom:15px;
+border:1px solid #cbd5e1;
+border-radius:10px;
+font-size:15px;
+}
+
+button{
+width:100%;
+padding:14px;
+border:none;
+background:#2563eb;
+color:white;
+font-size:16px;
+font-weight:600;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+.login-link{
+text-align:center;
+margin-top:20px;
+color:#64748b;
+}
+
+.login-link a{
+color:#2563eb;
+font-weight:600;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<a href="login.html" class="back-btn">← Back</a>
+
+<div class="container">
+
+<div class="logo">
+        Track<span>ify</span>
+    </div>
+
+<div class="subtitle">
+Create your account
+</div>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email">
+
+<input type="tel" placeholder="Mobile Number">
+
+<input type="password" placeholder="Password">
+
+<input type="password" placeholder="Confirm Password">
+
+<button onclick="register()">Create Account</button>
+
+<div class="login-link">
+Already have an account?
+<a href="login.html">Login</a>
+</div>
+
+</div>
+
+<script>
+function register(){
+
+alert("Registration Successful");
+
+window.location.href="login.html";
+
+}
+</script>
+
+</body>
+</html>
